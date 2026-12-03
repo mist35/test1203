@@ -1,164 +1,345 @@
 {
     "월요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-        
+        {
+            "time": "13:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
+        {
+            "time": "19:00",
+            "activity": "빨래널기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "샤워",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "화요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
+        {
+            "time": "13:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "한의원 가기",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
+        {
+            "time": "19:00",
+            "activity": "빨래널기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "샤워",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "수요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-       
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
+        {
+            "time": "13:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
+        {
+            "time": "19:00",
+            "activity": "빨래널기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "샤워",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "목요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-       
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
+        {
+            "time": "13:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "한의원 가기",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
             "activity": "저녁 식사",
             "done": false
-        }
+        },
+        {
+            "time": "19:00",
+            "activity": "빨래널기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "샤워",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "금요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
         {
-            "time": "18:00",
-            "activity": "저녁 식사",
+            "time": "13:00",
+            "activity": "점심식사",
             "done": false
-        }
+        },
+        {
+            "time": "14:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "19:00",
+            "activity": "장보기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "저녁식사",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "1:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "토요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-        
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
+        {
+            "time": "13:00",
+            "activity": "한의원 가기",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
-            "activity": "저녁 식사",
+            "activity": "산책",
             "done": false
-        }
+        },
+        {
+            "time": "20:00",
+            "activity": "저녁식사",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "1:00",
+            "activity": "취침",
+            "done": false
+        },
     ],
     "일요일": [
         {
-            "time": "07:30",
-            "activity": "기상 및 세면",
-            "done": false
-        },
-        {
-            "time": "08:00",
-            "activity": "아침 식사",
-            "done": false
-        },
-       
-        {
             "time": "12:00",
-            "activity": "점심 식사",
+            "activity": "기상 및 샤워",
             "done": false
         },
-       
+        {
+            "time": "13:00",
+            "activity": "점심식사",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "휴식",
+            "done": false
+        },
         {
             "time": "18:00",
-            "activity": "저녁 식사",
+            "activity": "산책",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "저녁식사",
+            "done": false
+        },
+        {
+            "time": "21:00",
+            "activity": "휴식",
+            "done": false
+        },
+        {
+            "time": "22:00",
+            "activity": "샤워",
+            "done": false
+        },
+        {
+            "time": "23:00",
+            "activity": "취침",
             "done": false
         }
     ]
